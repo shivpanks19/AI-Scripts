@@ -1,0 +1,15 @@
+{
+  "slug": "ai-training-needs-witnessed-proof-dec-2026",
+  "title": "AI Training, Witnessed Proof",
+  "documentId": "d1WiMZaOWHKRfGQsxkR7",
+  "imageUrl": "https://storage.googleapis.com/crm-demo-2fc0c.firebasestorage.app/eduhexa/1796355072335-image.png",
+  "outletId": "5qy4uU63AX6jLjDYvP19",
+  "primary": "https://msg91whatspp-454181684966.europe-west1.run.app/ai-content",
+  "primaryEndpointError": "404 Cannot POST /ai-content (retried once)",
+  "publishedVia": "https://crm-demo-2fc0c.web.app/ai-content",
+  "response": {
+    "success": true,
+    "documentId": "d1WiMZaOWHKRfGQsxkR7",
+    "path": "OUTLET/5qy4uU63AX6jLjDYvP19/AI_CONTENT/d1WiMZaOWHKRfGQsxkR7"
+  }
+}

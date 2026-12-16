@@ -1,0 +1,25 @@
+{
+  "slug": "ai-mandate-double-standard-dec-2026",
+  "title": "Mandates Without Judgment — Staff AI, Student Proof",
+  "imageUrl": "https://storage.googleapis.com/crm-demo-2fc0c.firebasestorage.app/eduhexa/1797392210452-image.png",
+  "documentId": "rMrTIPOUYiy97Z9eO5EM",
+  "notionUrl": "https://app.notion.com/p/438c45f0da5d8119ab58db760846ffcf",
+  "imageUpload": {
+    "endpoint": "https://image-function-926896730665.europe-west1.run.app",
+    "success": true,
+    "attempts": 1
+  },
+  "firestore": {
+    "primary": {
+      "endpoint": "https://msg91whatspp-454181684966.europe-west1.run.app/ai-content",
+      "success": false,
+      "attempts": 2,
+      "error": "HTTP 404 Cannot POST /ai-content"
+    },
+    "fallback": {
+      "endpoint": "https://crm-demo-2fc0c.web.app/ai-content",
+      "success": true,
+      "documentId": "rMrTIPOUYiy97Z9eO5EM"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "ai-policy-patchwork-dec-2026",
+  "title": "Policies Arrived Late — AI Alignment Gap",
+  "imageUrl": "https://storage.googleapis.com/crm-demo-2fc0c.firebasestorage.app/eduhexa/1797910336442-image.png",
+  "documentId": "a00s4scnglqPWl6dAlq2",
+  "notionUrl": "https://app.notion.com/p/43ec45f0da5d813db42cdb89be81a9a4",
+  "imageUpload": {
+    "endpoint": "https://image-function-926896730665.europe-west1.run.app",
+    "success": true,
+    "attempts": 1
+  },
+  "firestore": {
+    "primary": {
+      "endpoint": "https://msg91whatspp-454181684966.europe-west1.run.app/ai-content",
+      "success": false,
+      "attempts": 2,
+      "error": "HTTP 404 Cannot POST /ai-content"
+    },
+    "fallback": {
+      "endpoint": "https://crm-demo-2fc0c.web.app/ai-content",
+      "success": true,
+      "documentId": "a00s4scnglqPWl6dAlq2"
+    }
+  }
+}
